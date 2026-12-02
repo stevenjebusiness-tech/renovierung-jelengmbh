@@ -1,0 +1,43 @@
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__brand">
+      <a class="brand brand--footer" href="/" aria-label="JELEN Immobilien – Startseite"><span class="brand__name">JELEN</span><span class="brand__sub">Immobilien</span></a>
+      <p class="site-footer__claim">Sie haben die Immobilie.<br><em>Wir kümmern uns um den Rest.</em></p>
+    </div>
+    <div>
+      <h2 class="site-footer__title">Navigation</h2>
+      <ul class="site-footer__list">
+        <li><a href="{{page.home}}#leistungen">Leistungen</a></li>
+        <li><a href="{{page.home}}#ablauf">Ablauf</a></li>
+        <li><a href="{{page.home}}#rechner">Immobilienrechner</a></li>
+        <li><a href="{{page.home}}#ueber-uns">Über uns</a></li>
+        <li><a href="{{page.home}}#kontakt">Kontakt</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="site-footer__title">Region</h2>
+      <ul class="site-footer__list">
+        <li><a href="/immobilienmakler-bochum/">Immobilie verkaufen in Bochum</a></li>
+        <li><a href="/immobilienmakler-gelsenkirchen/">Immobilie verkaufen in Gelsenkirchen</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2 class="site-footer__title">Kontakt</h2>
+      <ul class="site-footer__list">
+        <li>{{company.owner}} · {{company.ownerTitle}}</li>
+        {{#if hasPhone}}<li><a href="{{phoneHref}}">{{company.phone}}</a></li>{{/if}}
+        {{#if hasEmail}}<li><a href="mailto:{{company.email}}">{{company.email}}</a></li>{{/if}}
+        <li><a href="{{page.home}}#kontakt">Anfrage über das Kontaktformular</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© {{year}} {{company.brand}}</p>
+    <ul class="site-footer__legal">
+      <li><a href="/impressum/">Impressum</a></li>
+      <li><a href="/datenschutz/">Datenschutz</a></li>
+      <li><a href="/rechtliche-hinweise/">Rechtliche Hinweise</a></li>
+    </ul>
+  </div>
+  {{#unless license}}<p class="container site-footer__status">Hinweis: Die Erlaubnis nach § 34c GewO befindet sich in Vorbereitung. Erlaubnispflichtige Vermittlungsleistungen werden erst nach ihrer Erteilung angeboten.</p>{{/unless}}
+</footer>

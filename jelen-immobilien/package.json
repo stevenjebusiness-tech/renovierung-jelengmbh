@@ -1,0 +1,26 @@
+{
+  "name": "jelen-immobilien",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JELEN Immobilien – Website mit Kontaktformular, Admin-Bereich und Immobilienrechner",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "images": "node scripts/images.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node server/server.mjs",
+    "dev": "node scripts/build.mjs && node server/server.mjs",
+    "hash-password": "node scripts/hash-password.mjs",
+    "test": "node --test \"tests/*.test.mjs\""
+  },
+  "dependencies": {
+    "nodemailer": "^6.10.1"
+  },
+  "devDependencies": {
+    "@fontsource-variable/manrope": "^5.3.0",
+    "@fontsource/cormorant-garamond": "^5.3.0",
+    "sharp": "^0.35.6"
+  }
+}

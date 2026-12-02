@@ -1,0 +1,47 @@
+<!--meta { "title": "Impressum | JELEN Immobilien", "ogTitle": "Impressum – JELEN Immobilien", "description": "Impressum von JELEN Immobilien, Steven Jelen – Immobilienmakler (IHK), Bochum, Gelsenkirchen und Ruhrgebiet.", "solidHeader": true, "breadcrumb": "Impressum", "priority": 0.2 } -->
+<section class="page-hero">
+  <div class="container">
+    <ol class="breadcrumb"><li><a href="/">Startseite</a></li><li aria-current="page">Impressum</li></ol>
+    <h1 class="page-hero__title">Impressum</h1>
+  </div>
+</section>
+<section class="section">
+  <div class="container prose">
+    {{#unless hasAddress}}<div class="legal-draft" role="note"><p><strong>Entwurf – vor Veröffentlichung vervollständigen und rechtlich prüfen lassen.</strong> Markierte Angaben fehlen noch. Sie werden in <code>site.config.json</code> gepflegt.</p></div>{{/unless}}
+    <h2>Angaben gemäß § 5 Digitale-Dienste-Gesetz (DDG)</h2>
+    <address>
+      {{company.brand}}<br>
+      Inhaber: {{{legal.owner}}}<br>
+      Rechtsform: {{{legal.legalForm}}}<br>
+      {{{legal.street}}}<br>
+      {{{legal.zipCity}}}
+    </address>
+
+    <h3>Kontakt</h3>
+    <p>Telefon: {{{legal.phone}}}<br>E-Mail: {{{legal.email}}}</p>
+
+    <h3>Umsatzsteuer-Identifikationsnummer</h3>
+    <p>{{{legal.vatId}}}</p>
+
+    <h3>Erlaubnis nach § 34c Gewerbeordnung (Immobilienmakler)</h3>
+    {{#if license}}
+    <p>Erlaubnis gemäß § 34c Abs. 1 Satz 1 Nr. 1 GewO, erteilt am {{{legal.permitDate}}}.<br>Zuständige Aufsichtsbehörde: {{{legal.authority}}}, {{{legal.authorityAddress}}}</p>
+    {{else}}
+    <p><mark class="todo">[Erlaubnis nach § 34c GewO: Status, erteilende Behörde und Datum – vor Veröffentlichung ergänzen]</mark><br>
+    Zuständige Aufsichtsbehörde: {{{legal.authority}}}<br>
+    Solange die Erlaubnis nicht erteilt ist, werden keine erlaubnispflichtigen Vermittlungsleistungen angeboten.</p>
+    {{/if}}
+
+    <h3>Qualifikation</h3>
+    <p>Immobilienmakler (IHK) – Weiterbildungsabschluss. Die Qualifikation ersetzt nicht die gewerberechtliche Erlaubnis nach § 34c GewO. <mark class="todo">[Bezeichnung des Abschlusses und verleihende IHK prüfen bzw. ergänzen]</mark></p>
+
+    <h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
+    <p>{{{legal.owner}}}, Anschrift wie oben</p>
+
+    <h3>Verbraucherstreitbeilegung</h3>
+    <p>Wir sind nicht bereit und nicht verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen. <mark class="todo">[Vor Veröffentlichung prüfen]</mark></p>
+
+    <h3>Weitere Hinweise</h3>
+    <p>Hinweise zur Haftung, zum Urheberrecht und zu Bildnachweisen finden Sie unter <a href="/rechtliche-hinweise/">Rechtliche Hinweise</a>.</p>
+  </div>
+</section>

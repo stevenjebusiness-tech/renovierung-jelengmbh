@@ -1,0 +1,39 @@
+<header class="site-header{{#if page.solidHeader}} is-solid{{/if}}" data-header>
+  <div class="site-header__inner">
+    <a class="brand" href="{{#if page.isHome}}#top{{else}}/{{/if}}" aria-label="JELEN Immobilien – zur Startseite">
+      <span class="brand__name">JELEN</span><span class="brand__sub">Immobilien</span>
+    </a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <ul class="nav__list">
+        <li><a class="nav__link" href="{{#if page.isHome}}#top{{else}}/{{/if}}">Startseite</a></li>
+        <li><a class="nav__link" href="{{page.home}}#leistungen">Leistungen</a></li>
+        <li><a class="nav__link" href="{{page.home}}#ansatz">Unser Ansatz</a></li>
+        <li><a class="nav__link" href="{{page.home}}#rechner">Immobilienrechner</a></li>
+        <li><a class="nav__link" href="{{page.home}}#ueber-uns">Über uns</a></li>
+        <li><a class="nav__link" href="{{page.home}}#kontakt">Kontakt</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--primary btn--sm site-header__cta" href="{{page.home}}#kontakt">Gespräch vereinbaren</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu" data-menu-toggle>
+      <span class="sr-only" data-menu-label>Menü öffnen</span>
+      <span class="menu-toggle__bar" aria-hidden="true"></span>
+      <span class="menu-toggle__bar" aria-hidden="true"></span>
+    </button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu" data-mobile-menu hidden>
+    <nav aria-label="Mobile Navigation">
+      <ol class="mobile-menu__list">
+        <li><a href="{{#if page.isHome}}#top{{else}}/{{/if}}"><span>01</span>Startseite</a></li>
+        <li><a href="{{page.home}}#leistungen"><span>02</span>Leistungen</a></li>
+        <li><a href="{{page.home}}#ansatz"><span>03</span>Unser Ansatz</a></li>
+        <li><a href="{{page.home}}#rechner"><span>04</span>Immobilienrechner</a></li>
+        <li><a href="{{page.home}}#ueber-uns"><span>05</span>Über uns</a></li>
+        <li><a href="{{page.home}}#kontakt"><span>06</span>Kontakt</a></li>
+      </ol>
+    </nav>
+    <div class="mobile-menu__foot">
+      <a class="btn btn--light" href="{{page.home}}#kontakt">Gespräch vereinbaren</a>
+      <p>Bochum · Gelsenkirchen · Ruhrgebiet</p>
+    </div>
+  </div>
+</header>

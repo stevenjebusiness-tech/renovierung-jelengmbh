@@ -1,0 +1,27 @@
+{
+  "_hinweis": "Zentrale Unternehmensangaben. Leere Felder werden auf der Website nicht angezeigt bzw. in den Rechtstexten als 'vor Veröffentlichung ergänzen' markiert. Nach Änderungen: npm run build",
+  "siteUrl": "",
+  "company": {
+    "brand": "JELEN Immobilien",
+    "owner": "Steven Jelen",
+    "ownerTitle": "Immobilienmakler (IHK)",
+    "legalForm": "",
+    "street": "",
+    "zip": "",
+    "city": "",
+    "phone": "",
+    "email": "",
+    "vatId": ""
+  },
+  "license34c": {
+    "confirmed": false,
+    "authority": "",
+    "authorityAddress": "",
+    "permitDate": ""
+  },
+  "partner": {
+    "name": "Jelen GmbH",
+    "url": "https://www.renovierung-jelengmbh.de/"
+  },
+  "areaServed": ["Bochum", "Gelsenkirchen", "Ruhrgebiet"]
+}
