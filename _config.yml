@@ -1,0 +1,3 @@
+# GitHub Pages (Jekyll): Der Ordner der Makler-Website wird nicht unter dieser Domain veröffentlicht.
+exclude:
+  - jelen-immobilien
