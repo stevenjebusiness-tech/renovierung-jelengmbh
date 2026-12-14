@@ -1,0 +1,56 @@
+<!--meta { "title": "Anfragen verwalten | JELEN Immobilien", "description": "Geschützter Administrationsbereich", "layout": "layout-admin", "noindex": true } -->
+<header class="admin-bar">
+  <a class="brand" href="/"><span class="brand__name">JELEN</span><span class="brand__sub">Immobilien · Admin</span></a>
+  <button class="btn btn--outline btn--sm" type="button" data-logout hidden>Abmelden</button>
+</header>
+
+<main class="admin-main" id="inhalt">
+  <section class="admin-login" data-view="login" hidden aria-labelledby="login-title">
+    <h1 class="display" id="login-title">Anmelden</h1>
+    <p class="admin-muted">Dieser Bereich ist nur für autorisierte Administratoren.</p>
+    <form class="admin-login__form" data-login-form novalidate>
+      <div class="field"><label class="field__label" for="a-user">Benutzername</label><input class="input" id="a-user" name="username" autocomplete="username" required></div>
+      <div class="field"><label class="field__label" for="a-pass">Passwort</label><input class="input" id="a-pass" name="password" type="password" autocomplete="current-password" required></div>
+      <button class="btn btn--primary btn--block" type="submit">Anmelden</button>
+      <p class="admin-msg" role="alert" data-login-msg></p>
+    </form>
+  </section>
+
+  <section class="admin-dash" data-view="dash" hidden aria-labelledby="dash-title">
+    <div class="admin-dash__head">
+      <div>
+        <h1 class="display" id="dash-title">Kundenanfragen</h1>
+        <p class="admin-muted" data-mail-status></p>
+      </div>
+      <div class="admin-stats" data-stats></div>
+    </div>
+    <div class="admin-tools">
+      <label class="sr-only" for="a-search">Anfragen durchsuchen</label>
+      <input class="input" id="a-search" type="search" placeholder="Suchen nach Name, E-Mail, Ort …" data-search>
+      <label class="sr-only" for="a-filter">Nach Status filtern</label>
+      <select class="input" id="a-filter" data-filter>
+        <option value="aktiv">Offen (neu &amp; in Bearbeitung)</option>
+        <option value="">Alle (ohne Spamverdacht)</option>
+        <option value="neu">Neu</option>
+        <option value="in Bearbeitung">In Bearbeitung</option>
+        <option value="erledigt">Erledigt</option>
+        <option value="archiviert">Archiviert</option>
+        <option value="spam">Spamverdacht</option>
+      </select>
+      <button class="btn btn--outline btn--sm" type="button" data-refresh>Aktualisieren</button>
+    </div>
+    <div class="admin-layout">
+      <ul class="admin-list" data-list aria-label="Anfragen"></ul>
+      <article class="admin-detail" data-detail aria-live="polite"><p class="admin-muted">Wählen Sie links eine Anfrage aus.</p></article>
+    </div>
+  </section>
+
+  <section class="admin-setup" data-view="setup" hidden>
+    <h1 class="display">Admin-Zugang nicht eingerichtet</h1>
+    <p>Setzen Sie auf dem Server die Umgebungsvariablen <code>ADMIN_USER</code> und <code>ADMIN_PASSWORD_HASH</code>. Den Hash erzeugen Sie mit <code>npm run hash-password</code>. Details stehen in der README.</p>
+  </section>
+  <section class="admin-setup" data-view="offline" hidden>
+    <h1 class="display">Server nicht erreichbar</h1>
+    <p>Der Admin-Bereich benötigt den Node.js-Server dieser Website (<code>npm start</code>). Eine rein statische Auslieferung reicht dafür nicht aus.</p>
+  </section>
+</main>
